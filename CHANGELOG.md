@@ -7,3 +7,4 @@
 - Мульти-версионная сборка: Minecraft **1.21.11** (`spawnericons-1.0.0.jar`) и **1.21.10** (`spawnericons-1.0.0-mc1.21.10.jar`).
 - Оригинальная пиксельная иконка: рамка спавнера с мобами (страйдер, варден, лягушка, аллей и свинья), очищенно увеличенная до 512×512 для GitHub/Modrinth и 256×256 для jar.
 - Лицензия MIT, автор VixoStudio.
+- Исправлен миксин `GuiGraphicsMixin`: цель `drawStackOverlay` указана с полным Yarn-дескриптором `(Lnet/minecraft/client/font/TextRenderer;Lnet/minecraft/item/ItemStack;IILjava/lang/String;)V`, из-за чего при ремапе она корректно превращается в `method_51432(...)` и мод не роняет игру при старте.

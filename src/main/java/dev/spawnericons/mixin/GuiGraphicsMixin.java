@@ -11,7 +11,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(DrawContext.class)
 public abstract class GuiGraphicsMixin {
-   @Inject(method = "drawStackOverlay(Lnet/minecraft/TextRenderer;Lnet/minecraft/ItemStack;IILjava/lang/String;)V", at = @At("HEAD"))
+   @Inject(method = "drawStackOverlay(Lnet/minecraft/client/font/TextRenderer;Lnet/minecraft/item/ItemStack;IILjava/lang/String;)V", at = @At("HEAD"))
    private void spawnericons$drawSpawnerIcon(TextRenderer font, ItemStack stack, int x, int y, String countText, CallbackInfo ci) {
       SpawnerOverlay.render((DrawContext) (Object) this, stack, x, y);
    }
