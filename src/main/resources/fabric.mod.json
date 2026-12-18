@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "spawnericons",
+  "version": "${version}",
+  "name": "Spawner Icons",
+  "description": "Shows the mob inside a spawner item as an icon (spawn egg art); empty spawners get a question mark. Client-side Fabric mod for Minecraft 1.21.10–1.21.11.",
+  "license": "MIT",
+  "icon": "assets/spawnericons/icon.png",
+  "authors": [
+    "VixoStudio"
+  ],
+  "contact": {
+    "homepage": "https://github.com/VixoStudio/SpawnerIcons",
+    "sources": "https://github.com/VixoStudio/SpawnerIcons",
+    "issues": "https://discord.gg/ChRFmkpjKT"
+  },
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.spawnericons.SpawnerIcons"
+    ]
+  },
+  "mixins": [
+    "spawnericons.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "${mc_dependency}",
+    "java": ">=21"
+  }
+}
